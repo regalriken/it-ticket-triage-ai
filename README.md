@@ -27,7 +27,7 @@ An automated Tier 1 IT support workflow that ingests incoming help desk tickets,
 ---
 
 ## Project Roadmap
-- [ X ] **Phase 1:** Environment, Git & Repository Foundation *(In Progress)*
+- [ X ] **Phase 1:** Environment, Git & Repository Foundation
 - [ ] **Phase 2:** ITIL 4 Triage Policy & Data Contract
 - [ ] **Phase 3:** Synthetic Dataset (50+ Tickets) & Input Sanitizer
 - [ ] **Phase 4:** AI Classifier, Rule Engine & Notification Flow
