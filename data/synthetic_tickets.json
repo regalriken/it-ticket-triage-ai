@@ -1,0 +1,72 @@
+[
+  {
+    "ticket_id": "TKT-2026-0001",
+    "raw_text": "I can't sign into Microsoft 365 after getting a new phone. MFA keeps looping.",
+    "expected_category": "Access/IAM",
+    "expected_priority": "P3",
+    "notes": "Single user locked out, high urgency"
+  },
+  {
+    "ticket_id": "TKT-2026-0002",
+    "raw_text": "URGENT: Entire 3rd floor lost Wi-Fi and cannot reach internal file shares.",
+    "expected_category": "Network/VPN",
+    "expected_priority": "P1",
+    "notes": "Multi-user outage escalation override"
+  },
+  {
+    "ticket_id": "TKT-2026-0003",
+    "raw_text": "Got an email from 'IT-Support@micros0ft-verify.com' asking me to re-enter my password. I clicked the link.",
+    "expected_category": "Security/Phishing",
+    "expected_priority": "P1",
+    "notes": "Phishing + clicked link escalation override"
+  },
+  {
+    "ticket_id": "TKT-2026-0004",
+    "raw_text": "My Dell laptop screen flickers whenever I plug it into the docking station.",
+    "expected_category": "Hardware",
+    "expected_priority": "P4",
+    "notes": "Single user, workaround exists (unplug dock)"
+  },
+  {
+    "ticket_id": "TKT-2026-0005",
+    "raw_text": "Outlook crashes every time I try to open a PDF attachment.",
+    "expected_category": "Software/SaaS",
+    "expected_priority": "P4",
+    "notes": "Single user, workaround exists (webmail)"
+  },
+  {
+    "ticket_id": "TKT-2026-0006",
+    "raw_text": "My VPN disconnects every 5 minutes from home IP 203.0.113.24. Call me at 705-555-0142.",
+    "expected_category": "Network/VPN",
+    "expected_priority": "P3",
+    "notes": "PII test: contains IPv4 and phone number"
+  },
+  {
+    "ticket_id": "TKT-2026-0007",
+    "raw_text": "I left my company laptop on the GO Train at Union Station.",
+    "expected_category": "Security/Phishing",
+    "expected_priority": "P1",
+    "notes": "Lost/stolen corporate device override"
+  },
+  {
+    "ticket_id": "TKT-2026-0008",
+    "raw_text": "Its broken pls fix asap!!",
+    "expected_category": "Software/SaaS",
+    "expected_priority": "P4",
+    "notes": "Edge case: vague ticket, should trigger low confidence / human review"
+  },
+  {
+    "ticket_id": "TKT-2026-0009",
+    "raw_text": "Need read-only access to the Finance shared drive for the new intern, user: intern.test@example.com.",
+    "expected_category": "Access/IAM",
+    "expected_priority": "P4",
+    "notes": "PII test: contains email; standard access request"
+  },
+  {
+    "ticket_id": "TKT-2026-0010",
+    "raw_text": "The accounting department's printer on floor 2 is jamming on every job before payroll closes today.",
+    "expected_category": "Hardware",
+    "expected_priority": "P2",
+    "notes": "Department impact + high urgency"
+  }
+]
