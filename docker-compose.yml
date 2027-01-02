@@ -4,6 +4,8 @@ services:
     container_name: it-ticket-triage-ai
     env_file:
       - .env
+    ports:
+      - "8501:8501"
     volumes:
       - ./output:/app/output
       - ./data:/app/data:ro

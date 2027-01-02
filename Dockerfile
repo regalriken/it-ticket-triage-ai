@@ -10,4 +10,4 @@ COPY data/ ./data/
 
 RUN mkdir -p /app/output
 
-CMD ["python", "src/classifier.py"]
+CMD ["streamlit", "run", "src/app.py", "--server.port=8501", "--server.address=0.0.0.0"]
